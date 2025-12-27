@@ -1,0 +1,103 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    background: radial-gradient(circle, #0b1d33, #020b18);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overFlow: hidden;
+}
+
+.christmas-text {
+    font-size: 72px;
+    font-weight: 900;
+    letter-spacing: 6px;
+    text-transform: uppercase;
+
+    background: linear-gradient(
+        90deg,
+        #ff3b3b,
+        #ffffff,
+        #2ecc71,
+        #ffffff,
+        #ff3b3b
+    );
+    background-size: 300%;
+
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    animation: shine 4s linear infinite;
+
+    text-shadow: 0 0 15px rgba(255, 255, 255, 0.4);
+
+    z-index: 2;
+}
+
+@keyframes shine {
+  0% { background-position: 0%; }
+  100% { background-position: 300%; }
+}
+
+.snowflakes {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.snowflake {
+    position: absolute;
+    top: -50px;
+    color: #fff;
+    font-size: 1.5em;
+    opacity: 0.8;
+
+    animation-name: fall;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+
+.snowflake:nth-child(1)  { left:  5%; animation-duration:  7s;  font-size: 1.2em; }
+.snowflake:nth-child(2)  { left: 15%; animation-duration: 12s;  font-size: 1.5em; }
+.snowflake:nth-child(3)  { left: 25%; animation-duration: 9s;   font-size: 1.1em; }
+.snowflake:nth-child(4)  { left: 35%; animation-duration: 14s;  font-size: 1.8em; }
+.snowflake:nth-child(5)  { left: 45%; animation-duration: 11s;  font-size: 1.3em; }
+.snowflake:nth-child(6)  { left: 55%; animation-duration: 13s;  font-size: 1.6em; }
+.snowflake:nth-child(7)  { left: 65%; animation-duration: 10s;  font-size: 1.2em; }
+.snowflake:nth-child(8)  { left: 75%; animation-duration: 15s;  font-size: 1.9em; }
+.snowflake:nth-child(9)  { left: 85%; animation-duration: 12s;  font-size: 1.4em; }
+.snowflake:nth-child(10) { left: 95%; animation-duration: 9s;   font-size: 1.1em; }
+
+@keyframes fall {
+  0% {
+    transform: translate(0, -100px) rotate(0deg);
+    opacity:0;
+  }
+
+  10% {
+    opacity: 1;
+  }
+
+  50% {
+    transform: translate(20px, 50vh) rotate(180deg);
+  }
+
+  100% {
+    transform: translate(-20px, 110vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+
+
+
+
